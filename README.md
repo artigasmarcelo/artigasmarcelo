@@ -1,10 +1,10 @@
 # Marcelo Artigas
 
-**Desenvolvimento de software · Consultoria de TI · Integrações e automação**
+**Desenvolvimento de software · Consultoria de TI · Automação logística · Integrações WMS/WCS**
 
 Atuo na [ATGS Tecnologia](https://github.com/artigasmarcelo), desenvolvendo soluções digitais para empresas que precisam organizar suas operações, integrar sistemas e transformar processos manuais em fluxos mais eficientes.
 
-Meu trabalho combina experiência em tecnologia da informação, visão de negócio e desenvolvimento de sistemas personalizados, da concepção à implantação.
+Meu trabalho combina experiência em tecnologia da informação, visão de negócio e desenvolvimento de sistemas personalizados, da concepção à implantação. Também atuo em consultoria para integração de sistemas logísticos e soluções de automação intralogística.
 
 ## Áreas de atuação
 
@@ -13,6 +13,15 @@ Meu trabalho combina experiência em tecnologia da informação, visão de negó
 | Sistemas web e APIs REST | Webhooks e APIs de terceiros | Sistemas de gestão e PDV |
 | Interfaces responsivas | Automação de processos | CRM e atendimento |
 | Backend e bancos de dados | Integrações entre plataformas | Consultoria de TI |
+| Sistemas personalizados | Integrações WMS, WCS e ERP | Automação logística e intralogística |
+
+## Logística e automação intralogística
+
+- **WMS (Warehouse Management System):** sistemas de gerenciamento de armazéns, fluxos operacionais e integração de informações.
+- **WCS (Warehouse Control System):** arquitetura e integração entre sistemas de gestão e controle de equipamentos de automação.
+- **Sorters e sistemas automatizados:** mapeamento de eventos, interfaces e APIs para integração com equipamentos de classificação e fluxos automatizados.
+- **Consultoria técnica:** levantamento de requisitos, análise de documentação, definição de contratos de integração, orientação técnica e recomendações de arquitetura.
+- **Integração de ecossistemas logísticos:** comunicação entre ERP, WMS, WCS e plataformas operacionais, com foco em rastreabilidade e confiabilidade dos fluxos de dados.
 
 ## Projetos selecionados
 
@@ -36,7 +45,7 @@ Meu trabalho combina experiência em tecnologia da informação, visão de negó
 
 **Infraestrutura e ferramentas:** Git · GitHub · Cloudflare Workers · Cloudflare Pages
 
-**Integrações:** Webhooks · WhatsApp Business Platform · APIs de terceiros
+**Integrações:** Webhooks · WhatsApp Business Platform · APIs de terceiros · WMS · WCS · ERP · Sorters
 
 ## Como trabalho
 
@@ -47,10 +56,10 @@ Meu trabalho combina experiência em tecnologia da informação, visão de negó
 
 ## About me
 
-I'm a software developer and IT consultant based in Brazil, focused on custom business applications, API integrations, web development and process automation. Through ATGS Tecnologia, I work on solutions designed to simplify operations and connect business systems.
+I'm a software developer and IT consultant based in Brazil, focused on custom business applications, API integrations, web development, process automation and intralogistics systems integration (WMS, WCS, ERP and sorters). Through ATGS Tecnologia, I work on solutions designed to simplify operations and connect business systems.
 
 ## Vamos conversar
 
-Estou aberto a oportunidades de desenvolvimento de sistemas, automação, integrações e consultoria tecnológica.
+Estou aberto a oportunidades de desenvolvimento de sistemas, automação logística, integrações WMS/WCS e consultoria tecnológica.
 
 **Marcelo Artigas | ATGS Tecnologia**
