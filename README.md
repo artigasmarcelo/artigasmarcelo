@@ -1,16 +1,56 @@
-## Hi there 👋
+# Marcelo Artigas
 
-<!--
-**artigasmarcelo/artigasmarcelo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvimento de software · Consultoria de TI · Integrações e automação**
 
-Here are some ideas to get you started:
+Atuo na [ATGS Tecnologia](https://github.com/artigasmarcelo), desenvolvendo soluções digitais para empresas que precisam organizar suas operações, integrar sistemas e transformar processos manuais em fluxos mais eficientes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu trabalho combina experiência em tecnologia da informação, visão de negócio e desenvolvimento de sistemas personalizados, da concepção à implantação.
+
+## Áreas de atuação
+
+| Desenvolvimento | Integrações | Tecnologia empresarial |
+| :--- | :--- | :--- |
+| Sistemas web e APIs REST | Webhooks e APIs de terceiros | Sistemas de gestão e PDV |
+| Interfaces responsivas | Automação de processos | CRM e atendimento |
+| Backend e bancos de dados | Integrações entre plataformas | Consultoria de TI |
+
+## Projetos selecionados
+
+| Projeto | Solução |
+| :--- | :--- |
+| **Gestão de restaurantes e PDV** | Gestão de pedidos, mesas, caixa, delivery e integrações com plataformas externas. |
+| **CRM de atendimento via WhatsApp** | Atendimento centralizado, múltiplas empresas, departamentos e histórico de conversas. |
+| **Sistema de gestão operacional** | Gestão de produtos, estoque, controles financeiros, relatórios e auditoria. |
+| **Gestão de orçamentos** | Cadastro de clientes, equipamentos, serviços e propostas comerciais em PDF. |
+| **Portal informativo** | Plataforma responsiva para organização, consulta e compartilhamento de informações. |
+
+> Os sistemas comerciais possuem repositórios privados para proteger a propriedade intelectual e as informações dos clientes. Estudos de caso e demonstrações serão disponibilizados separadamente.
+
+## Tecnologias e ferramentas
+
+**Frontend:** React · JavaScript · TypeScript · HTML · CSS
+
+**Backend:** Node.js · NestJS · APIs REST · Prisma
+
+**Dados:** PostgreSQL · SQL · Cloudflare D1
+
+**Infraestrutura e ferramentas:** Git · GitHub · Cloudflare Workers · Cloudflare Pages
+
+**Integrações:** Webhooks · WhatsApp Business Platform · APIs de terceiros
+
+## Como trabalho
+
+- Entendimento das necessidades e dos processos de negócio.
+- Planejamento técnico e desenvolvimento incremental.
+- Integração, validação e testes das funcionalidades.
+- Documentação, implantação e evolução contínua das soluções.
+
+## About me
+
+I'm a software developer and IT consultant based in Brazil, focused on custom business applications, API integrations, web development and process automation. Through ATGS Tecnologia, I work on solutions designed to simplify operations and connect business systems.
+
+## Vamos conversar
+
+Estou aberto a oportunidades de desenvolvimento de sistemas, automação, integrações e consultoria tecnológica.
+
+**Marcelo Artigas | ATGS Tecnologia**
