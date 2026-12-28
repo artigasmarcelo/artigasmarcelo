@@ -1,3 +1,5 @@
+![ATGS Tecnologia | Marcelo Artigas](https://raw.githubusercontent.com/artigasmarcelo/atgs-portfolio/main/assets/atgs-banner.png)
+
 # Marcelo Artigas
 
 **Desenvolvimento de software · Consultoria de TI · Automação logística · Integrações WMS/WCS**
@@ -17,6 +19,8 @@ Meu trabalho combina experiência em tecnologia da informação, visão de negó
 
 ## Logística e automação intralogística
 
+[Conheça minha atuação em WMS, WCS e sorters](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/automacao-logistica.md)
+
 - **WMS (Warehouse Management System):** sistemas de gerenciamento de armazéns, fluxos operacionais e integração de informações.
 - **WCS (Warehouse Control System):** arquitetura e integração entre sistemas de gestão e controle de equipamentos de automação.
 - **Sorters e sistemas automatizados:** mapeamento de eventos, interfaces e APIs para integração com equipamentos de classificação e fluxos automatizados.
@@ -31,11 +35,11 @@ Conheça os estudos de caso e a apresentação técnica das soluções no [Portf
 
 | Projeto | Solução |
 | :--- | :--- |
-| **Gestão de restaurantes e PDV** | Gestão de pedidos, mesas, caixa, delivery e integrações com plataformas externas. |
-| **CRM de atendimento via WhatsApp** | Atendimento centralizado, múltiplas empresas, departamentos e histórico de conversas. |
-| **Sistema de gestão operacional** | Gestão de produtos, estoque, controles financeiros, relatórios e auditoria. |
-| **Gestão de orçamentos** | Cadastro de clientes, equipamentos, serviços e propostas comerciais em PDF. |
-| **Portal informativo** | Plataforma responsiva para organização, consulta e compartilhamento de informações. |
+| **[Gestão de restaurantes e PDV](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/chefera-pdv.md)** | Gestão de pedidos, mesas, caixa, delivery e integrações com plataformas externas. |
+| **[CRM de atendimento via WhatsApp](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/crm-whatsapp.md)** | Atendimento centralizado, múltiplas empresas, departamentos e histórico de conversas. |
+| **[Sistema de gestão operacional](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/gestao-operacional.md)** | Gestão de produtos, estoque, controles financeiros, relatórios e auditoria. |
+| **[Gestão de orçamentos](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/gestao-orcamentos.md)** | Cadastro de clientes, equipamentos, serviços e propostas comerciais em PDF. |
+| **[Portal informativo](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/portal-informativo.md)** | Plataforma responsiva para organização, consulta e compartilhamento de informações. |
 
 > Os sistemas comerciais possuem repositórios privados para proteger a propriedade intelectual e as informações dos clientes. Estudos de caso e demonstrações serão disponibilizados separadamente.
 
