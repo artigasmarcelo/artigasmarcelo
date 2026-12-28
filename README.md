@@ -23,6 +23,10 @@ Meu trabalho combina experiência em tecnologia da informação, visão de negó
 - **Consultoria técnica:** levantamento de requisitos, análise de documentação, definição de contratos de integração, orientação técnica e recomendações de arquitetura.
 - **Integração de ecossistemas logísticos:** comunicação entre ERP, WMS, WCS e plataformas operacionais, com foco em rastreabilidade e confiabilidade dos fluxos de dados.
 
+## Portfólio
+
+Conheça os estudos de caso e a apresentação técnica das soluções no [Portfólio ATGS Tecnologia](https://github.com/artigasmarcelo/atgs-portfolio).
+
 ## Projetos selecionados
 
 | Projeto | Solução |
