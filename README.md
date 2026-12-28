@@ -29,7 +29,21 @@ Meu trabalho combina experiência em tecnologia da informação, visão de negó
 
 ## Portfólio
 
-Conheça os estudos de caso e a apresentação técnica das soluções no [Portfólio ATGS Tecnologia](https://github.com/artigasmarcelo/atgs-portfolio).
+[**Acessar o portfólio completo da ATGS Tecnologia**](https://github.com/artigasmarcelo/atgs-portfolio)
+
+Seis estudos de caso com imagens, arquitetura, fluxos operacionais e detalhes de integração.
+
+### Projetos em destaque
+
+| Chefera | CRM WhatsApp |
+| :--- | :--- |
+| [![Chefera: salão e gerenciamento de mesas](https://raw.githubusercontent.com/artigasmarcelo/atgs-portfolio/main/assets/chefera-salao-demo.png)](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/chefera-pdv.md) | [![CRM WhatsApp: atendimento centralizado](https://raw.githubusercontent.com/artigasmarcelo/atgs-portfolio/main/assets/crm-inbox-desktop-demo.png)](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/crm-whatsapp.md) |
+| [PDV, gestão de restaurantes e integrações](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/chefera-pdv.md) | [Atendimento multiempresa e API oficial](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/crm-whatsapp.md) |
+| **WMS, WCS e automação logística** | **Gestão operacional** |
+| [![Protótipo conceitual: WCS e sorter](https://raw.githubusercontent.com/artigasmarcelo/atgs-portfolio/main/assets/logistica-wcs-conceito.png)](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/automacao-logistica.md) | [![Sistema de gestão: resumo financeiro](https://raw.githubusercontent.com/artigasmarcelo/atgs-portfolio/main/assets/gestao-financeiro-dashboard-demo.png)](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/gestao-operacional.md) |
+| [Consultoria, contratos de APIs e fluxos logísticos](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/automacao-logistica.md) | [Operação, financeiro e auditoria](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/gestao-operacional.md) |
+
+As aplicações comerciais são apresentadas com dados fictícios, em prévias isoladas. A automação logística inclui modelos visuais conceituais e exemplos de arquitetura de referência, sem representar uma implantação específica.
 
 ## Projetos selecionados
 
@@ -41,7 +55,7 @@ Conheça os estudos de caso e a apresentação técnica das soluções no [Portf
 | **[Gestão de orçamentos](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/gestao-orcamentos.md)** | Cadastro de clientes, equipamentos, serviços e propostas comerciais em PDF. |
 | **[Portal informativo](https://github.com/artigasmarcelo/atgs-portfolio/blob/main/projetos/portal-informativo.md)** | Plataforma responsiva para organização, consulta e compartilhamento de informações. |
 
-> Os sistemas comerciais possuem repositórios privados para proteger a propriedade intelectual e as informações dos clientes. Estudos de caso e demonstrações serão disponibilizados separadamente.
+> Os sistemas comerciais possuem repositórios privados para proteger a propriedade intelectual e as informações dos clientes. Os estudos de caso e as demonstrações já estão disponíveis no portfólio público, sem expor código comercial ou dados de clientes.
 
 ## Tecnologias e ferramentas
 
